@@ -1,0 +1,30 @@
+﻿<Window x:Class="MenschGUI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Mensch GUI" Height="600" Width="600">
+    <ScrollViewer>
+        <StackPanel Margin="10">
+            <Button Content="Daten laden" Width="120" Margin="5" Click="Button_Click"/>
+            <Image Source="/assets/mensch.png" Width="39" Height="35" HorizontalAlignment="Right"/>
+            <TextBlock Text="Welche Informationen anzeigen?" Margin="5" FontWeight="Bold"/>
+            <WrapPanel>
+                <CheckBox x:Name="chkVorname" Content="Vorname" Margin="5"/>
+                <CheckBox x:Name="chkNachname" Content="Nachname" Margin="5"/>
+                <CheckBox x:Name="chkWohnort" Content="Wohnort" Margin="5"/>
+                <CheckBox x:Name="chkGeburtsort" Content="Geburtsort" Margin="5"/>
+                <CheckBox x:Name="chkBeruf" Content="Beruf" Margin="5"/>
+                <CheckBox x:Name="chkHochschule" Content="Hochschule" Margin="5"/>
+                <CheckBox x:Name="chkStudiengang" Content="Studiengang" Margin="5"/>
+                <CheckBox x:Name="chkInstitut" Content="Institut" Margin="5"/>
+                <CheckBox x:Name="chkFachbereich" Content="Fachbereich" Margin="5"/>
+                <CheckBox x:Name="chkStadtteil" Content="Stadtteil" Margin="5"/>
+                <CheckBox x:Name="chkOeffVerkehr" Content="Öff. Verkehr" Margin="5"/>
+                <CheckBox x:Name="chkDorfname" Content="Dorfname" Margin="5"/>
+                <CheckBox x:Name="chkLandwirtschaft" Content="Landwirtschaft" Margin="5"/>
+            </WrapPanel>
+
+            <Button Content="Anzeigen" Width="120" Margin="5" Click="BtnAnzeigen_Click"/>
+            <ComboBox x:Name="cmbErgebnis" Height="30" Margin="5"/>
+        </StackPanel>
+    </ScrollViewer>
+</Window>
