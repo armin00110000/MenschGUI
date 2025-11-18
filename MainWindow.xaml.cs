@@ -66,5 +66,17 @@ namespace MenschGUI
 
             cmbErgebnis.ItemsSource = anzeigenListe;
         }
+    
+
+    private void BtnTabelle_Click(object sender, RoutedEventArgs e)
+        {
+            if (personen == null || personen.Count == 0)
+            {
+                MessageBox.Show("Bitte zuerst Daten laden!");
+                return;
+            }
+            var tableWindow = new TableWindow(personen);
+            tableWindow.Show();
+        }
     }
 }

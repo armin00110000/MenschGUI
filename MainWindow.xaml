@@ -44,12 +44,11 @@
         </Style>
     </Window.Resources>
     <ScrollViewer>
-        
+
 
 
         <StackPanel Margin="10">
             <Button Content="Daten laden" Width="150" Style="{StaticResource Button3D}" Click="Button_Click"/>
-            <Image Source="/assets/mensch.png" Width="39" Height="35" HorizontalAlignment="Right"/>
             <TextBlock Text="Welche Informationen anzeigen?" Margin="5" FontWeight="Bold"/>
             <WrapPanel>
                 <CheckBox x:Name="chkVorname" Content="Vorname" Margin="5"/>
@@ -69,6 +68,10 @@
 
             <Button Content="Anzeigen" Width="150" Style="{StaticResource Button3D}" Click="BtnAnzeigen_Click"/>
             <ComboBox x:Name="cmbErgebnis" Height="30" Margin="5"/>
+
+            <Image Source="/assets/mensch.png" Width="350" Height="363" HorizontalAlignment="Center" RenderTransformOrigin="0.09,1.105"/>
+            <Button Content="Alle Infos anzeigen" Width="150" Style="{StaticResource Button3D}" Click="BtnTabelle_Click"/>
+
         </StackPanel>
     </ScrollViewer>
 </Window>
